@@ -1,6 +1,6 @@
 # SuperSuggestions
 
-what does this do????????
+HCSD CodeU Level 2 Project
 
 A neural network recommendation web app.
 
